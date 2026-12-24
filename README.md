@@ -1,31 +1,45 @@
-# Java Labs
+<div align="center">
+  <h1>Java Labs &amp; Coursework</h1>
+  <p><strong>Java OOP labs, client-server applications and a bug-tracker course project</strong><br/>
+  <em>Лабораторные по Java, клиент-серверные приложения и курсовой проект bug-трекера</em></p>
+  <p>
+    <img src="https://img.shields.io/badge/Java-OOP-ED8B00?logo=openjdk&logoColor=white" alt="Java OOP">
+    <img src="https://img.shields.io/badge/Build-Maven-C71A36?logo=apachemaven&logoColor=white" alt="Maven">
+    <img src="https://img.shields.io/badge/UI-JavaFX-4A90E2" alt="JavaFX">
+    <img src="https://img.shields.io/badge/Backend-Hibernate-59666C" alt="Hibernate">
+  </p>
+</div>
 
-**EN.** A collection of Java coursework: five laboratory assignments and a multi-module Bug Tracker course project using Java 21, Maven, JavaFX, Hibernate, MySQL and Log4j.
+## Overview · Обзор
 
-**RU.** Учебные и курсовые работы на Java: пять лабораторных и многомодульный проект Bug Tracker с клиент-серверной архитектурой.
+A collection of university Java assignments: object-oriented modelling, collections, interfaces, logging, Maven, JDBC/Hibernate and TCP client-server applications, finished with a multi-module bug-tracker course project.
 
-## Состав репозитория
+Сборник университетских работ по Java: объектно-ориентированное моделирование, коллекции, интерфейсы, логирование, Maven, JDBC/Hibernate и TCP-клиент-серверные приложения, завершённый многомодульным курсовым проектом — bug-трекером.
 
-| Каталог | Содержание |
+## Labs · Лабораторные
+
+| Folder · Папка | Focus · Содержание |
 | --- | --- |
-| `Lab1` | работа с массивами, Maven и Log4j |
-| `Lab2` | объектная модель фермы, наследование и сервисный слой |
-| `Lab3` | интерфейсы, перечисления и журнал вакцинации |
-| `Lab4` | отдельные задачи по ООП и расширенная модель фермы |
-| `Lab5` | клиент и сервер с Maven-сборкой |
-| `курсовой проект (5-6-7 лаба)` | Bug Tracker: модули `common`, `server` и `client` |
+| `Lab1/` | Array utilities and console entry point · Работа с массивами и консольный запуск |
+| `Lab2/` | Farm OOP model: animals, enums, services and log4j2 · ООП-модель фермы: животные, enum’ы, сервисы и log4j2 |
+| `Lab3/` | Interfaces and inheritance: feeding, production, vaccination journal · Интерфейсы и наследование: кормление, продуктивность, журнал вакцинации |
+| `Lab4/` | Collections, small tasks and refactored farm model · Коллекции, малые задачи и доработанная модель фермы |
+| `Lab5/` | Client-server app: console client, multithreaded server, serialization and Hibernate repositories · Клиент-серверное приложение: консольный клиент, многопоточный сервер, сериализация и Hibernate-репозитории |
+| `курсовой проект (5-6-7 лаба)/` | Bug tracker: `client` / `server` / `common` modules, JavaFX UI, tasks, projects, comments, tags and statistics · Курсовой bug-трекер: модули `client` / `server` / `common`, JavaFX, задачи, проекты, комментарии, теги и статистика |
 
-## Технологии
+## Run · Запуск
 
-**Java 21 · Maven · JavaFX · Hibernate · MySQL · Gson · Lombok · Log4j**
+Open the required module in **IntelliJ IDEA** as a Maven project and run its entry point:
 
-## Запуск
+- `Lab1`–`Lab4` — console applications (`Main.java`).
+- `Lab5` — start `Lab5_server`, then `Lab5_client`.
+- Coursework — start the `server` module, then the `client` module.
 
-Каждый каталог открывается как отдельный проект в IDE. Для модулей с `pom.xml` используется Maven:
+Откройте нужный модуль в **IntelliJ IDEA** как Maven-проект и запустите точку входа:
 
-```bash
-cd Lab1
-mvn compile
-```
+- `Lab1`–`Lab4` — консольные приложения (`Main.java`).
+- `Lab5` — сначала `Lab5_server`, затем `Lab5_client`.
+- Курсовой — сначала модуль `server`, затем `client`.
 
-Курсовой проект требует **Java 21**, **Maven** и настроенный сервер **MySQL**. Параметры подключения находятся в конфигурации модуля `server`.
+> Database and server connection settings live in the module resource files (`*.properties`, `hibernate.cfg.xml`).  
+> *Настройки БД и подключения к серверу находятся в ресурсах модулей (`*.properties`, `hibernate.cfg.xml`).*
